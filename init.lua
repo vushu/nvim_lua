@@ -1,5 +1,7 @@
 -- Disable compatibility to old-time vi
 vim.opt.compatible = false
+vim.opt.guicursor = "" -- removing the annoying q symbol
+
 
 -- Settings
 vim.opt.history = 700
@@ -249,7 +251,7 @@ vim.keymap.set('n', '<leader>h', ':bprevious<CR>', { noremap = true })
 vim.keymap.set('n', '<leader>bq', ':bp <BAR> bd #<CR>', { noremap = true })
 
 -- Fast keys autocommands
-local filetypes = 'dart,glsl,fsharp,cpp,c,haxe,java,typescript,javascript,css,rust,cs'
+local filetypes = 'dart,glsl,fsharp,cpp,c,haxe,java,typescript,javascript,css,rust,cs,d'
 
 vim.api.nvim_create_augroup('fast_keys', { clear = true })
 
